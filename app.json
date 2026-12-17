@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "ပယၩ့–ဖျိၩ့ ကွ့ၭကျိၭ",
+    "slug": "myanmar-karen-translator",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "myanmarkaren",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.myanmarkaren.translator",
+      "buildNumber": "2"
+    },
+    "android": {
+      "package": "com.myanmarkaren.translator",
+      "versionCode": 3,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#111B13"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-web-browser",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 36,
+            "minSdkVersion": 24,
+            "targetSdkVersion": 36
+          }
+        }
+      ],
+      "./plugins/with-secure-window.js"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ef2f3a5c-2e87-41c9-80e3-2572cbc45321"
+      }
+    },
+    "owner": "salarklain"
+  }
+}
